@@ -8,26 +8,6 @@
     <p align="center">int heavily encouraged if you're into ghost (the band), if you have seen the creep movies and/or the creep tapes, if you're into cinematography and like watching movies and if we share any other interest in general!! even though i'm incredibly awkward i promise, i like meeting new people!!</p>
     <p align="center">also please don't even try to roleplay with me, i'm too stupid for that.</p>
     <p align="center"><img src="https://64.media.tumblr.com/146726efcd6972ac45be49becd0fbe16/e474b320071e09e0-27/s1280x1920/618032186a3c592549e1933bf72c087a9ff1077f.pnj" width="500"/></p>
-    <p align="right"><i>divider made by @/pixopix on tumblr.</i></p>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <p align="left"><img src="https://media1.tenor.com/m/cWhH-kZ1IEEAAAAd/go-to-sleep.gif" width="100"/></p><p align="left">you want to follow me on letterboxd soooooo bad...</p>
   </body>
 </html>
 
